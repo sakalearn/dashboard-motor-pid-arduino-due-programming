@@ -1,0 +1,6 @@
+*.zip
+*.deb
+PID-Studio-Linux-*/
+PID-Studio-Windows-*/
+pid-studio_*/
+__pycache__/
